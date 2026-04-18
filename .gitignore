@@ -13,22 +13,24 @@ Thumbs.db
 # --- FRONTEND (React) ---
 /frontend-react/node_modules/
 /frontend-react/build/
-/frontend-react/.env.local
-/frontend-react/.env.development.local
-/frontend-react/.env.test.local
-/frontend-react/.env.production.local
+/frontend-react/smart-frontend/.env
+/frontend-react/smart-frontend/.env.local
+/frontend-react/smart-frontend/.env.development.local
+/frontend-react/smart-frontend/.env.test.local
+/frontend-react/smart-frontend/.env.production.local
 
 # --- IOT (PlatformIO) ---
 # Empêche d'envoyer les fichiers de compilation lourds
 .pio/
 .clang_complete
 .gcc-flags.json
-/iot-collecte/.pio/
-/iot-commande/.pio/
+/iot-collecte-32/Smart_Irrigation_Collecte/.pio/
+/iot-commande-8266/Smart_Irrigation_Commande/.pio/
 
 # --- SÉCURITÉ (Important !) ---
-# Si vous utilisez des fichiers de config séparés pour les secrets
-config.h
+# Fichiers de configuration contenant des secrets IoT / Firebase
+/iot-collecte-32/Smart_Irrigation_Collecte/include/config.h
+/iot-commande-8266/Smart_Irrigation_Commande/include/config.h
 secrets.py
 *.pem
 
