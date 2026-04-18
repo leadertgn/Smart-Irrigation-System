@@ -1,0 +1,25 @@
+// =====================================================================
+// Smart Irrigation System — ESP32 Collecte — Configuration Template
+// Copy this file to config.h and fill in your values.
+// config.h is listed in .gitignore and must NEVER be committed.
+// =====================================================================
+#pragma once
+
+// --- Backend ---
+// Full URL of the /api/data/collect endpoint on your Node.js backend
+#define DEFAULT_BACKEND_URL  "https://your-backend.onrender.com/api/data/collect"
+
+// IoT secret token — must match IOT_SECRET_TOKEN in backend .env
+#define DEFAULT_IOT_TOKEN    "change-me-with-a-strong-random-token"
+
+// DHT sensor type: "11" for DHT11, "22" for DHT22
+#define DEFAULT_DHT_TYPE     "11"
+
+// --- GPIO Pin Mapping ---
+#define PIN_DHT      4    // GPIO4  — DHT sensor data pin
+#define PIN_SOIL_Z1  34   // GPIO34 (ADC1_CH6) — Soil moisture zone 1
+#define PIN_SOIL_Z2  35   // GPIO35 (ADC1_CH7) — Soil moisture zone 2
+
+// --- Sampling ---
+#define MEASURE_INTERVAL_MS  5000   // Interval between individual readings (ms)
+#define NB_MEASURES_FOR_AVG  4      // Number of readings to average before sending

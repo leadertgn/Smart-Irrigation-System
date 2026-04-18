@@ -1,0 +1,19 @@
+// =====================================================================
+// Smart Irrigation System — ESP8266 Commande — Configuration Template
+// Copy this file to config.h and fill in your values.
+// config.h is listed in .gitignore and must NEVER be committed.
+// =====================================================================
+#pragma once
+
+// --- Firebase Realtime Database ---
+// Found in Firebase Console → Realtime Database → Data tab (URL at the top)
+#define FIREBASE_HOST  "https://your-project-id-default-rtdb.firebaseio.com"
+
+// Legacy database secret (Firebase Console → Project Settings → Service Accounts → Database secrets)
+// Or use a Firebase ID token for stronger security
+#define FIREBASE_AUTH  "your-firebase-database-secret-or-legacy-token"
+
+// --- NTP / Time ---
+#define NTP_SERVER           "pool.ntp.org"
+#define GMT_OFFSET_SEC       3600   // UTC offset in seconds (e.g. 3600 for UTC+1 / WAT)
+#define DAYLIGHT_OFFSET_SEC  0      // Daylight saving time offset in seconds
